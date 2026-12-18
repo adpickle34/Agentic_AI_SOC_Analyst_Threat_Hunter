@@ -1,7 +1,5 @@
 # 🔥(POC) Demo of An Unpopular Opinion: AI + SOC Analysts
 
-<a href="https://www.youtube.com/watch?v=oWa5Wxb8w-o"><img width="50" height="15" alt="image" src="https://github.com/user-attachments/assets/910838d4-5917-4bbd-8abe-9820376a5781" /></a>  Youtube Video: [https://www.youtube.com/watch?v=oWa5Wxb8w-o](https://www.youtube.com/watch?v=oWa5Wxb8w-o)
-
 > **AI will replace bad SOC Analysts, not good ones.**
 
 I just built an **Agentic AI SOC Analyst / Threat Hunter** that does hours of manual work in minutes.
@@ -34,14 +32,6 @@ But it does mean the days of “click-next analysts” are numbered.
 
 ---
 
-## 🎥 Demo
-
-I even made a short demo video of my Agentic AI in action — doing the work *with me*, not *for me*.
-
-👉 [Watch the demo](https://www.youtube.com/watch?v=oWa5Wxb8w-o)
-
----
-
 ### 🛠️ Built With
 VS Code · Python · ChatGPT 5 Nano
 
@@ -56,13 +46,7 @@ VS Code · Python · ChatGPT 5 Nano
 
 ---
 
-### 🔗 Tags
-
-Youtube Video: [https://www.youtube.com/watch?v=oWa5Wxb8w-o](https://www.youtube.com/watch?v=oWa5Wxb8w-o)
-
----
-
-# 🛡️ MITRE ATT\&CK Walkthrough with Explanations
+# 🛡️ MITRE ATT&CK Walkthrough with Explanations
 
 I will go thru the Full MITRE ATT\&CK to see what we can find.
 
